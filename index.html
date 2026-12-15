@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webs a medida para salones · Book With Roma</title>
+<meta name="description" content="Webs personalizadas para salones de belleza y educadoras: diseño a medida, tu dominio, WhatsApp y cobro online con Stripe. Planes desde $600 de lanzamiento.">
+<meta property="og:title" content="Webs a medida para salones · Book With Roma">
+<meta property="og:description" content="Tu salón, con una web que se ve como tu trabajo. Planes Esencial, Profesional y Premium.">
+<meta property="og:image" content="https://bookwithroma.com/icons/og-1200x630.png">
+<link rel="icon" href="img/simbolo.svg">
+<style>
+:root{
+  --rosa:#FB6095;--rosa-p:#CF2D5E;--rosa-c:#FE7AAB;--velo:#FFF0F5;
+  --nacar:#FFFAF7;--fondo:#FBFBFD;--tinta:#1D1D1F;--gris:#6E6E73;--linea:#E5E2E0;
+  --degr:linear-gradient(135deg,#FE7AAB 0%,#FB6095 55%,#CF2D5E 100%);
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  --ease:cubic-bezier(.22,.7,.18,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--sans);background:var(--nacar);color:var(--tinta);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.08;font-weight:700}
+.rosa{background:var(--degr);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--rosa-p)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-rosa{background:var(--degr);color:#fff;box-shadow:0 14px 30px -12px rgba(207,45,94,.6)}
+.btn-linea{border:1.5px solid var(--linea);background:#fff;color:var(--tinta)}
+/* Nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,250,247,.82);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid rgba(229,226,224,.7)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:17px}
+.marca img{width:26px;height:auto}
+.marca small{font-weight:500;color:var(--gris)}
+nav .btn{padding:10px 18px;font-size:14px}
+/* Hero */
+.hero{padding:64px 0 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,68px);margin:14px 0 18px}
+.hero p{font-size:clamp(17px,2.2vw,20px);color:var(--gris);max-width:30ch}
+.hero .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.lanz{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:var(--velo);color:var(--rosa-p);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+.lanz::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--rosa);box-shadow:0 0 0 0 rgba(251,96,149,.6);animation:latido 2s infinite}
+@keyframes latido{70%,100%{box-shadow:0 0 0 10px rgba(251,96,149,0)}}
+/* Teléfono con la web real */
+.telefono{position:relative;justify-self:center;width:300px;height:610px;border-radius:46px;background:#111;padding:12px;box-shadow:0 50px 80px -30px rgba(29,29,31,.45),0 0 0 1px #2a2a2c inset}
+.telefono::before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:20px;background:#000;z-index:2}
+.telefono iframe{width:100%;height:100%;border:0;border-radius:34px;background:#121010}
+.etiqueta{position:absolute;left:-30px;bottom:70px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 20px 40px -16px rgba(29,29,31,.3);font-size:13px;line-height:1.35;animation:flota 6s ease-in-out infinite}
+.etiqueta b{display:block;font-size:15px}
+@keyframes flota{50%{transform:translateY(-10px)}}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:40px}.etiqueta{left:-8px}}
+/* Secciones */
+section{padding:84px 0}
+.cabeza{text-align:center;max-width:640px;margin:0 auto 48px}
+.cabeza h2{font-size:clamp(32px,4.8vw,48px);margin:12px 0}
+.cabeza p{color:var(--gris);font-size:18px}
+/* Planes */
+.planes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+@media(max-width:900px){.planes{grid-template-columns:1fr;max-width:460px;margin:0 auto}}
+.plan{position:relative;background:#fff;border:1px solid var(--linea);border-radius:28px;padding:32px 26px 28px;display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s}
+.plan:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(29,29,31,.3)}
+.plan.dest{border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--degr) border-box;box-shadow:0 30px 70px -30px rgba(207,45,94,.45)}
+.cinta{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--degr);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:7px 16px;border-radius:999px;white-space:nowrap}
+.plan h3{font-size:26px}
+.plan .para{color:var(--gris);font-size:15px;margin:6px 0 20px;min-height:46px}
+.antes{color:var(--gris);font-size:17px;text-decoration:line-through;text-decoration-color:var(--rosa)}
+.precio{font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.precio small{font-size:16px;font-weight:500;color:var(--gris);letter-spacing:0}
+.nota{font-size:13px;color:var(--rosa-p);font-weight:600;margin:8px 0 22px}
+.plan ul{list-style:none;display:grid;gap:11px;margin-bottom:28px;flex:1}
+.plan li{position:relative;padding-left:28px;font-size:15px}
+.plan li::before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:var(--velo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%23CF2D5E' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.plan li.mas{font-weight:600}
+.plan .btn{width:100%}
+.mant{margin:34px auto 0;max-width:760px;display:flex;align-items:center;gap:20px;background:#fff;border:1px solid var(--linea);border-radius:22px;padding:22px 26px}
+.mant b{font-size:34px;letter-spacing:-.03em;white-space:nowrap}
+.mant p{color:var(--gris);font-size:15px}
+.mant p strong{color:var(--tinta)}
+@media(max-width:600px){.mant{flex-direction:column;align-items:flex-start;gap:6px}}
+/* Pasos */
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:p}
+@media(max-width:800px){.pasos{grid-template-columns:1fr}}
+.paso{background:#fff;border:1px solid var(--linea);border-radius:24px;padding:28px}
+.paso::before{counter-increment:p;content:counter(p);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--degr);color:#fff;font-weight:700;margin-bottom:16px}
+.paso h3{font-size:20px;margin-bottom:8px}
+.paso p{color:var(--gris);font-size:15px}
+/* Preguntas */
+.faq{max-width:760px;margin:0 auto}
+details{border-bottom:1px solid var(--linea)}
+summary{cursor:pointer;list-style:none;padding:22px 36px 22px 0;font-weight:600;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:26px;font-weight:400;color:var(--rosa);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--gris);padding:0 0 22px}
+/* Cierre */
+.cierre{background:var(--tinta);color:#fff;border-radius:36px;margin:0 20px;padding:70px 24px;text-align:center;position:relative;overflow:hidden}
+.cierre::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--rosa);filter:blur(140px);opacity:.35;top:-260px;left:50%;transform:translateX(-50%)}
+.cierre>*{position:relative}
+.cierre h2{font-size:clamp(32px,5vw,52px);max-width:16ch;margin:0 auto 14px}
+.cierre p{color:rgba(255,255,255,.7);margin-bottom:30px}
+footer{text-align:center;color:var(--gris);font-size:13px;padding:40px 20px}
+/* Reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.etiqueta,.lanz::before{animation:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="marca" href="#"><img src="img/simbolo.svg" alt="">Book With Roma <small>· Webs</small></a>
+  <a class="btn btn-rosa" href="#planes">Ver planes</a>
+</div></nav>
+
+<header class="wrap hero">
+  <div>
+    <span class="eyebrow rv">Webs a medida para salones y educadoras</span>
+    <h1 class="rv">Una web que se ve <span class="rosa">como tu trabajo.</span></h1>
+    <p class="rv">Diseño personalizado, tu propio dominio, reservas por WhatsApp y, si quieres, cobro online con tarjeta.</p>
+    <div class="acciones rv">
+      <a class="btn btn-rosa" href="#planes">Ver planes</a>
+      <a class="btn btn-linea" href="https://lillyreyes.com" target="_blank" rel="noopener">Ver un ejemplo real ↗</a>
+    </div>
+    <span class="lanz rv">Precio de lanzamiento para las 5 primeras clientas</span>
+  </div>
+  <div class="rv" style="position:relative;justify-self:center">
+    <div class="telefono"><iframe src="https://lillyreyes.com" title="Ejemplo: lillyreyes.com" loading="lazy"></iframe></div>
+    <div class="etiqueta"><b>lillyreyes.com</b>Plan Premium · desliza dentro ↕</div>
+  </div>
+</header>
+
+<section id="planes">
+  <div class="wrap">
+    <div class="cabeza">
+      <span class="eyebrow rv">Planes</span>
+      <h2 class="rv">Elige cómo quieres <span class="rosa">brillar</span></h2>
+      <p class="rv">Pago único. Sin mensualidades: solo pagas cuando pides cambios.</p>
+    </div>
+    <div class="planes">
+      <article class="plan rv">
+        <h3>Esencial</h3>
+        <p class="para">Para empezar con una presencia profesional.</p>
+        <span class="antes">$800</span>
+        <div class="precio">$600 <small>USD</small></div>
+        <p class="nota">Lanzamiento · 5 primeras clientas</p>
+        <ul>
+          <li>Web de una página con tu foto y tu estilo</li>
+          <li>Servicios y precios</li>
+          <li>Galería de tus trabajos</li>
+          <li>Sobre mí y contacto con mapa</li>
+          <li>Botón de WhatsApp para reservar</li>
+          <li>Tu dominio propio conectado, con candado HTTPS</li>
+        </ul>
+        <a class="btn btn-linea" href="https://wa.me/15156450340?text=Hola%20%F0%9F%92%85%20Me%20interesa%20el%20plan%20Esencial%20de%20web" target="_blank" rel="noopener">Quiero el Esencial</a>
+      </article>
+
+      <article class="plan rv" style="transition-delay:.08s">
+        <h3>Profesional</h3>
+        <p class="para">Diseño premium para destacar de verdad.</p>
+        <span class="antes">$1,000</span>
+        <div class="precio">$800 <small>USD</small></div>
+        <p class="nota">Lanzamiento · 5 primeras clientas</p>
+        <ul>
+          <li class="mas">Todo lo del Esencial, y además:</li>
+          <li>Diseño premium hecho a tu medida</li>
+          <li>Animaciones y videos de tu estudio</li>
+          <li>Galería en movimiento</li>
+          <li>Cursos o servicios con ficha de información detallada</li>
+        </ul>
+        <a class="btn btn-linea" href="https://wa.me/15156450340?text=Hola%20%F0%9F%92%85%20Me%20interesa%20el%20plan%20Profesional%20de%20web" target="_blank" rel="noopener">Quiero el Profesional</a>
+      </article>
+
+      <article class="plan dest rv" style="transition-delay:.16s">
+        <span class="cinta">Como lillyreyes.com</span>
+        <h3>Premium</h3>
+        <p class="para">Tu web cobra por ti, las 24 horas.</p>
+        <span class="antes">$1,400</span>
+        <div class="precio"><span class="rosa">$1,000</span> <small>USD</small></div>
+        <p class="nota">Lanzamiento · 5 primeras clientas</p>
+        <ul>
+          <li class="mas">Todo lo del Profesional, y además:</li>
+          <li>Cobro online con Stripe: depósitos o pago completo</li>
+          <li>Tarjeta, Apple Pay y Google Pay</li>
+          <li>El dinero llega directo a tu cuenta</li>
+          <li>Aviso de «pago recibido» para tu clienta</li>
+        </ul>
+        <a class="btn btn-rosa" href="https://wa.me/15156450340?text=Hola%20%F0%9F%92%85%20Me%20interesa%20el%20plan%20Premium%20de%20web" target="_blank" rel="noopener">Quiero el Premium</a>
+      </article>
+    </div>
+
+    <div class="mant rv">
+      <b>$100</b>
+      <p><strong>Mantenimiento solo cuando lo necesites.</strong> Cada vez que quieras cambiar precios, fotos o textos, lo pides y lo hacemos. Sin cuotas mensuales.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="cabeza">
+      <span class="eyebrow rv">Cómo funciona</span>
+      <h2 class="rv">Tu web en <span class="rosa">3 pasos</span></h2>
+    </div>
+    <div class="pasos">
+      <div class="paso rv"><h3>Cuéntanos de tu negocio</h3><p>Rellenas un formulario corto desde el teléfono y nos mandas tus fotos y tu logo por WhatsApp.</p></div>
+      <div class="paso rv" style="transition-delay:.08s"><h3>Diseñamos tu web</h3><p>La creamos con tu estilo y tus colores, y la revisas antes de publicarla.</p></div>
+      <div class="paso rv" style="transition-delay:.16s"><h3>La publicamos</h3><p>Con tu propio dominio y lista para compartir en tu Instagram y tus redes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="cabeza">
+      <span class="eyebrow rv">Preguntas</span>
+      <h2 class="rv">Lo que suelen preguntarnos</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>¿Tengo que pagar una mensualidad?</summary><p>No. La web es un pago único. Solo pagas $100 cuando pides cambios.</p></details>
+      <details><summary>¿Necesito tener un dominio?</summary><p>Te recomendamos uno propio (por ejemplo, tunombre.com). Se compra a tu nombre y suele costar entre $10 y $20 al año. Nosotros lo conectamos a tu web.</p></details>
+      <details><summary>¿Cómo funciona el cobro online del plan Premium?</summary><p>Usamos Stripe, a nombre de tu negocio. Tus clientas pagan con tarjeta, Apple Pay o Google Pay y el dinero llega directo a tu cuenta. Stripe cobra su propia comisión por cada pago.</p></details>
+      <details><summary>¿Puedo ver una web terminada?</summary><p>Sí: <a href="https://lillyreyes.com" target="_blank" rel="noopener">lillyreyes.com</a> es una web Premium hecha por nosotros.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding:20px 0 0">
+  <div class="cierre rv">
+    <span class="eyebrow" style="color:var(--rosa-c)">Plazas de lanzamiento limitadas</span>
+    <h2 style="margin-top:14px">Tu salón merece una web a su altura.</h2>
+    <p>Escríbenos y te contamos qué plan encaja contigo.</p>
+    <a class="btn btn-rosa" href="https://wa.me/15156450340?text=Hola%20%F0%9F%92%85%20Quiero%20informaci%C3%B3n%20sobre%20las%20webs%20para%20salones" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
+</section>
+
+<footer>© 2026 Book With Roma · <a href="https://bookwithroma.com">bookwithroma.com</a></footer>
+
+<script>
+var io = new IntersectionObserver(function(es){
+  es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } });
+}, {threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
